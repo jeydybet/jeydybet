@@ -1,0 +1,51 @@
+.paseitos {
+  background-color: #AEC6CF; /* Igual que tu HTML original */
+  text-align: center;
+  padding: 20px;
+  font-family: Georgia, serif;
+  min-height: 100vh;
+}
+
+h1 {
+  color: #003366;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 18px;
+  color: #222;
+  max-width: 600px;
+  margin: 0 auto 20px auto;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  font-weight: bold;
+  font-size: 20px;
+  margin-top: 15px;
+}
+
+img {
+  border-radius: 10px;
+  margin: 10px 0 30px 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+button {
+  background-color: #003366;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #005580;
+}

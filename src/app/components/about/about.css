@@ -1,0 +1,26 @@
+.sobre-mi-container {
+  background-color: #BDECB6;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+}
+
+.sobre-mi-container h1 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.sobre-mi-container img {
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.sobre-mi-container a {
+  color: #1a73e8;
+  text-decoration: none;
+}
+
+.sobre-mi-container a:hover {
+  text-decoration: underline;
+}
